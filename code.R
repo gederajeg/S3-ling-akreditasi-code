@@ -3,10 +3,12 @@ library(tidyverse)
 
 y2023 <- read_excel("Edited-Rekapitulasi data publikasi.xlsx",
                          sheet = "2023",
-                         skip = 1)
+                         skip = 1) |> 
+  filter(Status == "DITERIMA")
 y2024 <- read_excel("Edited-Rekapitulasi data publikasi.xlsx",
                          sheet = "2024",
-                         skip = 1)
+                         skip = 1) |> 
+  filter(Status == "DITERIMA")
 y2025 <- read_excel("Edited-Rekapitulasi data publikasi.xlsx",
                     sheet = "2025",
                     skip = 1) |> 
